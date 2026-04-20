@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #edeae4;
+  --bg-card: #e6e2db;
+  --bg-card-hover: #dedad2;
+  --border: rgba(60, 55, 48, 0.12);
+  --text-primary: #2c2a26;
+  --text-secondary: #6b6660;
+  --text-muted: #9e9891;
+  --accent: #3d5a4c;
+  --accent-light: rgba(61, 90, 76, 0.08);
+  --shadow-card: 0 1px 3px rgba(44, 42, 38, 0.08);
+  --shadow-modal: -8px 0 48px rgba(44, 42, 38, 0.12);
+  --radius-card: 16px;
+  --radius-btn: 8px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: "DM Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", serif;
+}
